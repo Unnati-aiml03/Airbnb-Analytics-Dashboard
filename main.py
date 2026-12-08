@@ -7,7 +7,7 @@ from dash import Dash, dcc, html, Input, Output
 # 1. LOAD DATASET
 # ----------------------------------------------------
 
-url = "https://raw.githubusercontent.com/Coding-with-Adam/Dash-by-Plotly/master/Other/Monterrey/airbnb.csv"
+
 
 # 1. LOAD DATASET
 
@@ -86,13 +86,13 @@ max_price = max(1000, int(df['price'].max()))
 # ----------------------------------------------------
 
 app = Dash(__name__)
-server = app.server
+
 
 
 app.layout = html.Div([
 
     html.H1(
-        'Airbnb Listings - Monterrey',
+        'Airbnb Listings - New York City' ,
         style={
             'textAlign': 'center',
             'color': '#333'
@@ -241,6 +241,4 @@ def update_graph(nights, price_range):
 # 5. RUN APPLICATION
 # ----------------------------------------------------
 
-if __name__ == '__main__':
-
-    app.run(debug=True)
+server = app.server
